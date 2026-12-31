@@ -18,7 +18,7 @@ Summary:    Common library set for nnstreamer-edge
 # 2. Ubuntu : ./debian/changelog
 # 3. Tizen : ./packaging/nnstreamer-edge.spec
 # 4. TizenRT : ./tools/build_TizenRT/Makefile
-Version:    0.2.8
+Version:    0.2.10
 Release:    1
 Group:      Machine Learning/ML Framework
 Packager:   Sangjung Woo <sangjung.woo@samsung.com>
@@ -218,6 +218,9 @@ rm -rf %{buildroot}
 %endif # unittest
 
 %changelog
+* Thu Dec 31 2026 MyungJoo Ham <myungjoo.ham@samsung.com>
+- Release of 0.2.10
+
 * Wed Aug 27 2025 Sangjung Woo <sangjung.woo@samsung.com>
 - Release of 0.2.8 (Tizen 10.0 M2)
 
