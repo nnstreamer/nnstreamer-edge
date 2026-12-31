@@ -1,3 +1,9 @@
+nnstreamer-edge (0.2.10.0) unstable bionic focal jammy noble; urgency=medium
+
+  * 0.2.10 Release
+
+ -- MyungJoo Ham <myungjoo.ham@samsung.com>  Thu, 31 Dec 2026 13:48:18 +0900
+
 nnstreamer-edge (0.2.8.0) unstable bionic focal jammy noble; urgency=medium
 
   * 0.2.8 Release (Tizen 10.0 M2)

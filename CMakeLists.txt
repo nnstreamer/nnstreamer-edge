@@ -12,7 +12,7 @@ OPTION(ENABLE_CUSTOM_CONNECTION "Enable custom connection" ON)
 OPTION(MQTT_SUPPORT     "Enable MQTT" OFF)
 
 IF (NOT DEFINED VERSION)
-    SET(VERSION    0.2.8)
+    SET(VERSION    0.2.10)
 ENDIF()
 
 # Only the unit tests are C++. GoogleTest 1.17 (Ubuntu 26.04) needs C++17,
